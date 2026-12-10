@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/configuration/schema.json",
+  "name": "solsurvive-coingecko",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-01-01",
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "head_sampling_rate": 1 },
+    "traces": { "enabled": true, "head_sampling_rate": 0.1 }
+  },
+  "vars": {
+    "SOLANA_RPC_URL": "https://api.mainnet-beta.solana.com",
+    "PUBLIC_BASE_URL": "https://solsurvive-coingecko.yeqingzhu1971.workers.dev"
+  }
+  // Secret (NEVER commit): run `wrangler secret put COINGECKO_PRO_API_KEY`
+}
