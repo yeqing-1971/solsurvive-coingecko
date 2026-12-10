@@ -1,0 +1,22 @@
+{
+  "name": "solsurvive-coingecko",
+  "version": "1.0.0",
+  "description": "SolSurvive — Solana Long-Tail Survival, Narrative Rotation & Embeddable Forensics Engine powered by CoinGecko Analyst API and Solana Mainnet RPC",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node tests/test_solsurvive.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": [
+    "solana",
+    "coingecko",
+    "cloudflare-workers",
+    "analytics",
+    "data-journalism",
+    "onchain",
+    "kaplan-meier"
+  ],
+  "license": "MIT"
+}
