@@ -1,0 +1,15 @@
+# Secrets & local runtime variables (NEVER commit)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Dependencies & build artifacts
+node_modules/
+.wrangler/
+dist/
+
+# OS & logs
+.DS_Store
+*.log
